@@ -160,7 +160,9 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-11-28T21:46:38.308Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "pbi-workforce-performance-02",
@@ -173,7 +175,9 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-11-28T21:46:38.368Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "pbi-field-performance-01",
