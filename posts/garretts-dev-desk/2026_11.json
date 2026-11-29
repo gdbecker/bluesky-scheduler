@@ -211,7 +211,9 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-11-29T21:47:41.114Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "pbi-bd-pipeline-01",
