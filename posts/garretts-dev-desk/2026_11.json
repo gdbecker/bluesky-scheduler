@@ -196,7 +196,9 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-11-29T15:14:00.519Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "pbi-field-performance-02",
