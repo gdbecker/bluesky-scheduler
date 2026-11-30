@@ -232,7 +232,9 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-11-30T16:47:34.485Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "pbi-bd-pipeline-02",
