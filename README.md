@@ -1,6 +1,6 @@
 # Bluesky Scheduler
 
-![Bluesky Scheduler](https://github.com/YOUR_USERNAME/bluesky-scheduler/actions/workflows/bluesky-scheduler.yml/badge.svg)
+![Bluesky Scheduler](https://github.com/gdbecker/bluesky-scheduler/actions/workflows/bluesky-scheduler.yml/badge.svg)
 
 A lightweight, multi-account Bluesky content scheduler built with Node.js, GitHub Actions, and the AT Protocol.
 
