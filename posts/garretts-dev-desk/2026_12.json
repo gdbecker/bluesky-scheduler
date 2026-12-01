@@ -16,7 +16,9 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "posted_at": "2026-12-01T15:24:53.087Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "home-systems-record-02",
