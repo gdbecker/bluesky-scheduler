@@ -70,7 +70,19 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "A project update that should take 15 minutes somehow takes an hour. Sound familiar?\n\nA lot of that time goes into figuring out what matters before you even start writing. Briefly helps you organize those scattered notes into a clear, useful brief.\n\nhttps://briefly.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3p3l7xvzk2l",
+        "cid": "bafyreifju2t7clzgiydzhr4jdtbbnskmajehjkkabuyhq4h37ag7q4canm",
+        "reply_to": null,
+        "posted_at": "2026-12-02T15:34:53.772Z"
+      }
+    ],
+    "posted_at": "2026-12-02T15:34:53.772Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "briefly-clear-updates-02",
