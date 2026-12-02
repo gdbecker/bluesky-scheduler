@@ -31,7 +31,27 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Sometimes the frustrating part of a home repair starts before anyone picks up a tool.\n\nYou're searching for a manual, wondering whether the warranty is still active, or trying to remember who handled the last repair. A little preparation can make those moments easier.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3nhfzzorr2t",
+        "cid": "bafyreiapkswtli2rafisclequ4nqw7mqbc47vtne7bwvsxfataiebrhcuq",
+        "reply_to": null,
+        "posted_at": "2026-12-02T00:01:24.500Z"
+      },
+      {
+        "index": 1,
+        "text": "Try choosing one major appliance today. Find its model number, warranty information, and service history, then put those details in one place.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3nhg25tra2x",
+        "cid": "bafyreieawibpdb36qpusax5hocx5tjhsagpqrmkfaemq7x26tht4azzvkm",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3nhfzzorr2t",
+        "posted_at": "2026-12-02T00:01:24.636Z"
+      }
+    ],
+    "posted_at": "2026-12-02T00:01:24.637Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "briefly-clear-updates-01",
