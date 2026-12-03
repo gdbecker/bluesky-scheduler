@@ -101,7 +101,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Your next project update is probably hiding in five different places: meeting notes, spreadsheets, messages, deadlines, and your own memory.\n\nGetting everything together is often the hardest part. Briefly gives you a place to turn those scattered details into something useful.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3q2bqaeh72a",
+        "cid": "bafyreib7cbuj2paten4qvs6jlm53jcw2pk3if6xlvucansiynux3w6szui",
+        "reply_to": null,
+        "posted_at": "2026-12-03T00:44:20.575Z"
+      },
+      {
+        "index": 1,
+        "text": "https://briefly.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3q2bqb5vc23",
+        "cid": "bafyreiesynb7xqnilstiqkkjhdoterykvneosa4ayfhx4pycvfyguuzoqa",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3q2bqaeh72a",
+        "posted_at": "2026-12-03T00:44:20.599Z"
+      }
+    ],
+    "posted_at": "2026-12-03T00:44:20.600Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "budget-snapshot-hoa-clarity-01",
