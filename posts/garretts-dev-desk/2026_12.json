@@ -140,7 +140,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "An HOA budget can be completely accurate and still leave homeowners confused.\n\nBalancing the numbers is important, but so is helping people understand what their dues support, why expenses are changing, and how the community is preparing for future needs.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3rp77xb5z2q",
+        "cid": "bafyreibwiijwn3zla455uvph6zlss3ob4j7ytq2enzzudktwb4mf7ku4pa",
+        "reply_to": null,
+        "posted_at": "2026-12-03T16:31:25.464Z"
+      },
+      {
+        "index": 1,
+        "text": "I built Budget Snapshot to help make those conversations clearer: https://budgetsnapshot.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3rp7apbqg2u",
+        "cid": "bafyreiau2hvo7asxvqhvk3xr74jgdylhz3jvn4vuh6g322i5ajmwoykkoy",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3rp77xb5z2q",
+        "posted_at": "2026-12-03T16:31:25.502Z"
+      }
+    ],
+    "posted_at": "2026-12-03T16:31:25.502Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "budget-snapshot-hoa-clarity-02",
