@@ -245,7 +245,9 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "missed",
+    "missed_at": "2026-12-04T23:10:16.837Z",
+    "missed_reason": "Exceeded 180-minute posting limit."
   },
   {
     "id": "decision-untangler-hidden-tradeoffs-01",
