@@ -212,7 +212,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Meeting minutes aren't supposed to be a transcript of everything everyone said.\n\nFor HOA boards, nonprofits, and volunteer committees, the real value is preserving what the group considered, decided, and agreed to do next.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3udzi7yyz2l",
+        "cid": "bafyreihguzr3d4sey6z3yzxjpgdh4ytpk6myxnpwzk5xeb3tbhzlyblxwq",
+        "reply_to": null,
+        "posted_at": "2026-12-04T17:49:20.774Z"
+      },
+      {
+        "index": 1,
+        "text": "I built Community Minutes to make organizing that record a little easier: https://communityminutes.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3udziwg6v2u",
+        "cid": "bafyreifrwdrttj7awtbcnkl6fxij4vjwq35rjjzgr2hz7ftrxd7qeix3ya",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3udzi7yyz2l",
+        "posted_at": "2026-12-04T17:49:20.857Z"
+      }
+    ],
+    "posted_at": "2026-12-04T17:49:20.881Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "community-minutes-not-a-transcript-02",
