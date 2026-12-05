@@ -284,7 +284,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Ever feel like you've made the same decision five times without actually deciding?\n\nOption A feels right on Monday. Option B looks better on Tuesday. By Wednesday, you're researching everything again and wondering why you can't settle on an answer.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qbbz3m2z",
+        "cid": "bafyreiccvgjb3skize53qp5s45nlc266gog24ugvcxmeykokixjaodtxii",
+        "reply_to": null,
+        "posted_at": "2026-12-05T20:16:54.447Z"
+      },
+      {
+        "index": 1,
+        "text": "Sometimes it helps to look underneath the options. Decision Untangler is designed for that kind of reflection: https://decisionuntangler.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qbv25y2a",
+        "cid": "bafyreicuqrh5w5sbsa7g2h3pythtqsc2bkgvucj3nly4zq6vmq2j3jij5m",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qbbz3m2z",
+        "posted_at": "2026-12-05T20:16:54.503Z"
+      }
+    ],
+    "posted_at": "2026-12-05T20:16:54.504Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "decision-untangler-hidden-tradeoffs-02",
@@ -297,7 +317,27 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Going back and forth on a decision doesn't always mean you need more information.\n\nSometimes you've already considered the practical details several times. Another round of research may bring you back to the same unanswered questions.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qbwm2m2d",
+        "cid": "bafyreicszvkwtmucnsunq6n3zbuzh34yzpxllm4qi67odnmamyfzhr2xza",
+        "reply_to": null,
+        "posted_at": "2026-12-05T20:16:54.555Z"
+      },
+      {
+        "index": 1,
+        "text": "Try writing down what you genuinely don't know yet. If the list is short, the difficulty may have more to do with the tradeoffs than the available facts.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qby5dd2x",
+        "cid": "bafyreia54ffitkvreh2yqnre55fy5grxi5gzuh2boksiy636iwo3dxsxu4",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3x4qbwm2m2d",
+        "posted_at": "2026-12-05T20:16:54.604Z"
+      }
+    ],
+    "posted_at": "2026-12-05T20:16:54.605Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "notice-writer-calm-violation-notices-01",
