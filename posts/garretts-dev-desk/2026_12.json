@@ -356,7 +356,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "An HOA violation notice doesn't have to sound angry to be taken seriously.\n\nFormality and hostility are different things. A calm message can clearly identify a concern, explain the expectation, and communicate a deadline without making the resident feel personally attacked.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3zji7qv5a2r",
+        "cid": "bafyreiazvuba7eppytjtulbo74x7klcnevxloqdie42y6k262yqq3fenlm",
+        "reply_to": null,
+        "posted_at": "2026-12-06T19:10:22.532Z"
+      },
+      {
+        "index": 1,
+        "text": "Notice Writer helps community volunteers create clearer, more professional notices: https://noticewriter.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3zjiaelbc2a",
+        "cid": "bafyreieims6cwnt7jj5vxjzf7p6e3a3aijih24fklcjk5j6su47stmfysy",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n3zji7qv5a2r",
+        "posted_at": "2026-12-06T19:10:22.625Z"
+      }
+    ],
+    "posted_at": "2026-12-06T19:10:22.625Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "notice-writer-calm-violation-notices-02",
