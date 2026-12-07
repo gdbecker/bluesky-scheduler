@@ -389,7 +389,35 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "When writing a violation notice, describe what was observed rather than how frustrating it feels.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n426x6f4sk25",
+        "cid": "bafyreie3ajppinnixsppwbcqefnzjmll7zik4ysgvzbftmuyo5clcg74aa",
+        "reply_to": null,
+        "posted_at": "2026-12-07T01:34:32.414Z"
+      },
+      {
+        "index": 1,
+        "text": "Words like \"unsightly\" or \"unacceptable\" can make a message sound personal. Specific details about the condition, location, and applicable requirement give residents something concrete to understand and address.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n426x6iytc25",
+        "cid": "bafyreigozyij6iwudxo5v43grdsovxhb4lkcryi3xaryvnl632hczef4oe",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n426x6f4sk25",
+        "posted_at": "2026-12-07T01:34:32.539Z"
+      },
+      {
+        "index": 2,
+        "text": "Try reviewing your next notice for subjective language. Could you replace it with an observable fact?",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n426x6khcf2u",
+        "cid": "bafyreidhgid6jbrr3fwm5sdz3sbmlr3vs7mwtntbr76ny363b4dasrvcnm",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n426x6iytc25",
+        "posted_at": "2026-12-07T01:34:32.594Z"
+      }
+    ],
+    "posted_at": "2026-12-07T01:34:32.594Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "thinking-lens-changing-perspectives-01",
