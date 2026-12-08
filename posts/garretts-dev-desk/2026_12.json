@@ -469,7 +469,27 @@
     ],
     "media": [],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "Have you ever spent an entire afternoon thinking about something, only to realize you're asking yourself the same questions you started with?\n\nMore time doesn't always produce a better perspective. Sometimes we're simply taking another lap around a familiar problem.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n45sll3jso2h",
+        "cid": "bafyreibjfeypzhpcyes43fnxzf3ldvjc4infycuci7svvqnr3iw6x5s6z4",
+        "reply_to": null,
+        "posted_at": "2026-12-08T12:03:57.132Z"
+      },
+      {
+        "index": 1,
+        "text": "Try writing down the question you've been repeating. Then ask yourself whether answering it would actually help you move forward, or whether there's a more useful question to explore.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n45sll7qbo2r",
+        "cid": "bafyreidodcvg24nvy5dz5k5cbvivftmiitn3v2aakpg72vyjlhqgdcv7zm",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n45sll3jso2h",
+        "posted_at": "2026-12-08T12:03:57.269Z"
+      }
+    ],
+    "posted_at": "2026-12-08T12:03:57.270Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "waf-forgotten-exceptions-01",
