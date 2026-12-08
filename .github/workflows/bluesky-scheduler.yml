@@ -138,7 +138,7 @@ jobs:
         env:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
 
-          MAX_LATENESS_MINUTES: "500"
+          MAX_LATENESS_MINUTES: "1500"
           ALLOW_LATE_POSTS: "true"
 
           BLUESKY_GDD_IDENTIFIER: ${{ secrets.BLUESKY_GDD_IDENTIFIER }}
