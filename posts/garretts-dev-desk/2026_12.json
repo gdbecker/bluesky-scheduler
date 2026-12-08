@@ -508,7 +508,27 @@
       }
     ],
     "alt": [],
-    "status": "queued"
+    "status": "posted",
+    "bluesky_posts": [
+      {
+        "index": 0,
+        "text": "The things we forget aren't usually the obvious things.\n\nPhone, wallet, and keys have become part of our routine. It's the lunch waiting in the fridge, the paperwork beside the printer, or the gift sitting by the stairs that gets left behind.",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n46ihfkv3y2a",
+        "cid": "bafyreigbssn3dzv2fqtkjov5lk2qgt5rj34g324dbefqk7w4jbs3umkfni",
+        "reply_to": null,
+        "posted_at": "2026-12-08T18:35:20.102Z"
+      },
+      {
+        "index": 1,
+        "text": "I built What Am I Forgetting? to help catch those everyday oversights before they become inconvenient surprises: https://whatamiforgetting.garrettsdevdesk.com",
+        "uri": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n46ihgauew2z",
+        "cid": "bafyreibuuejzlyavf7qz4cqvqwsgphms7e4edwx7mafrjblqgqx6zbm6ue",
+        "reply_to": "at://did:plc:ohrgfh64yex5eld6i65kbl6b/app.bsky.feed.post/3n46ihfkv3y2a",
+        "posted_at": "2026-12-08T18:35:20.173Z"
+      }
+    ],
+    "posted_at": "2026-12-08T18:35:20.174Z",
+    "posted_account": "garretts_dev_desk"
   },
   {
     "id": "waf-forgotten-exceptions-02",
